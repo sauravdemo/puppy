@@ -1,4 +1,4 @@
-module puppy
+module github.com/sauravdemo/puppy
 
 go 1.27.5
 
